@@ -10,4 +10,5 @@
 💡 Ask: “Best selling products in amazon?” 
 📦 Get: Grounded answers from scraped product pages.
 
-![Uploading image.png…]()
+<img width="1312" height="1400" alt="image" src="https://github.com/user-attachments/assets/d910635e-d39c-411e-89a5-ac9b0eeebea3" />
+
